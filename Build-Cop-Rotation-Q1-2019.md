@@ -1,0 +1,15 @@
+### Archived Schedule
+
+* **2019-01-01**: [@avalenzu](https://github.com/avalenzu) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2019-01-08**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
+* **2019-01-15**: [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2019-01-22**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
+* **2019-01-29**: [@rpoyner-tri](https://github.com/rpoyner-tri) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2019-02-05**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
+* **2019-02-12**: [@avalenzu](https://github.com/avalenzu) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2019-02-19**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
+* **2019-02-26**: [@ggould-tri](https://github.com/ggould-tri) and [@liangfok](https://github.com/liangfok)
+* **2019-03-05**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
+* **2019-03-12**: [@avalenzu](https://github.com/avalenzu) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2019-03-19**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
+* **2019-03-26**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI), [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI), and [@tri-ltyyu](https://github.com/tri-ltyyu)
