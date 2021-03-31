@@ -1,0 +1,15 @@
+### Archived Schedule
+
+* **2019-04-02**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
+* **2019-04-09**: [@avalenzu](https://github.com/avalenzu) and [@rpoyner-tri](https://github.com/rpoyner-tri)
+* **2019-04-16**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2019-04-23**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@liangfok](https://github.com/liangfok)
+* **2019-04-30**: [@jamiesnape](https://github.com/BetsyMcPhail) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2019-05-07**: [@DamrongGuoy](https://github.com/DamrongGuoy), [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI), and [@tri-ltyyu](https://github.com/tri-ltyyu)
+* **2019-05-14**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
+* **2019-05-21**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@ggould-tri](https://github.com/ggould-tri)
+* **2019-05-28**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2019-06-04**: [@avalenzu](https://github.com/avalenzu) and [@tri-ltyyu](https://github.com/tri-ltyyu)
+* **2019-06-11**: [@jamiesnape](https://github.com/BetsyMcPhail) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2019-06-18**: [@ggould-tri](https://github.com/ggould-tri) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)
+* **2019-06-25**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@jamiesnape](https://github.com/jamiesnape)
