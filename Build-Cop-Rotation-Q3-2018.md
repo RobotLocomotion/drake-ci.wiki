@@ -1,0 +1,15 @@
+### Archived Schedule
+
+* **2018-07-03**: [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI) and [@liangfok](https://github.com/liangfok)
+* **2018-07-10**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2018-07-17**: [@rpoyner-tri](https://github.com/rpoyner-tri) and [@naveenoid](https://github.com/naveenoid)
+* **2018-07-24**: [@fbudin69500](https://github.com/fbudin69500) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2018-07-31**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@kunimatsu-tri](https://github.com/kunimatsu-tri)
+* **2018-08-07**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@fbudin69500](https://github.com/fbudin69500)
+* **2018-08-14**: [@avalenzu](https://github.com/avalenzu) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2018-08-21**: [@fbudin69500](https://github.com/fbudin69500) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2018-08-28**: [@ggould-tri](https://github.com/ggould-tri) and [@liangfok](https://github.com/liangfok)
+* **2018-09-04**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@fbudin69500](https://github.com/fbudin69500)
+* **2018-09-11**: [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI) and [@naveenoid](https://github.com/naveenoid)
+* **2018-09-18**: [@fbudin69500](https://github.com/fbudin69500) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2018-09-25**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@rpoyner-tri](https://github.com/rpoyner-tri)
