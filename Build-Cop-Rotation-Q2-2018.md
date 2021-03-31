@@ -1,0 +1,16 @@
+### Archived Schedule
+
+* **2018-04-03**: [@kunimatsu-tri](https://github.com/kunimatsu-tri) and [@thduynguyen](https://github.com/thduynguyen)
+* **2018-04-10**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@fbudin69500](https://github.com/fbudin69500)
+* **2018-04-17**: [@avalenzu](https://github.com/avalenzu) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2018-04-24**: [@fbudin69500](https://github.com/fbudin69500) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2018-05-01**: [@jadecastro](https://github.com/jadecastro) and [@soonho-tri](https://github.com/soonho-tri)
+* **2018-05-01**: [@jadecastro](https://github.com/jadecastro) and [@soonho-tri](https://github.com/soonho-tri)
+* **2018-05-08**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2018-05-15**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@fbudin69500](https://github.com/fbudin69500)
+* **2018-05-22**: [@avalenzu](https://github.com/avalenzu) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2018-05-29**: [@fbudin69500](https://github.com/fbudin69500) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2018-06-05**: [@jadecastro](https://github.com/jadecastro) and [@soonho-tri](https://github.com/soonho-tri)
+* **2018-06-12**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@m-chaturvedi](https://github.com/m-chaturvedi)
+* **2018-06-19**: [@ggould-tri](https://github.com/ggould-tri) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2018-06-26**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@m-chaturvedi](https://github.com/m-chaturvedi)
