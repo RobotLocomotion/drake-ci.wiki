@@ -21,7 +21,7 @@
 * **2021-05-31**: Holiday
 * **2021-06-01**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@ggould-tri](https://github.com/ggould-tri)
 * **2021-06-08**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@rpoyner-tri](https://github.com/rpoyner-tri)
-* **2021-06-15**: [@avalenzu](https://github.com/avalenzu) and [@jamiesnape](https://github.com/jamiesnape)
+* **2021-06-15**: [@avalenzu](https://github.com/avalenzu) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
 * **2021-06-22**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@ggould-tri](https://github.com/ggould-tri)
 * **2021-06-29**: [@rpoyner-tri](https://github.com/@rpoyner-tri) and [@tri-ltyyu](https://github.com/tri-ltyyu)
 * **2021-07-05**: Holiday :us:
