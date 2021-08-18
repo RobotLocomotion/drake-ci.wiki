@@ -127,6 +127,15 @@ var squashingNow = review.labels.indexOf('status: squashing now') >= 0;
 if (multipleCommits && !(properlyCurated || squashingNow)) {
   bad_reasons.push('commits need curation (https://drake.mit.edu/reviewable.html#curated-commits)');
 }
+var mergeStyle = (multipleCommits && properlyCurated) ? 'merge' : 'squash';
+
+// Check that merges are always onto the tip.
+var baseSha = review.revisions.slice(-1)[0].baseCommitSha;
+var headSha = review.pullRequest.target.headCommitSha;
+if ((mergeStyle == 'merge') && (baseSha != headSha)) {
+  // TODO(jwnimmer-tri) Enable me.
+  // bad_reasons.push('needs rebase onto latest master')
+}
 
 // List bad reasons (only) if there are any, otherwise list the good ones (only).
 var description;
@@ -143,12 +152,12 @@ var defaultSquashCommitMessage = review.pullRequest.title + ' (#' + review.pullR
 return {
   completed: (bad_reasons.length === 0),
   description: description,
-  mergeStyle: properlyCurated ? 'merge' : 'squash',
+  mergeStyle: mergeStyle,
   disableGitHubApprovals: true,
   syncRequestedReviewers: false,  
-  debug: {'approvals': approvals,
-          'defaultSquashCommitMessage': defaultSquashCommitMessage,
-          'platformExemptFiles': platformExemptFiles,
-          'platformRequiredFiles': platformRequiredFiles}
+  debug: {approvals: approvals, baseSha: baseSha, headSha: headSha,
+          defaultSquashCommitMessage: defaultSquashCommitMessage,
+          platformExemptFiles: platformExemptFiles,
+          platformRequiredFiles: platformRequiredFiles}
 };
 ```
