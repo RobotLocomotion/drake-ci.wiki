@@ -136,8 +136,7 @@ var mergeStyle = (multipleCommits && properlyCurated) ? 'merge' : 'squash';
 var baseSha = review.revisions.slice(-1)[0].baseCommitSha;
 var headSha = review.pullRequest.target.headCommitSha;
 if ((mergeStyle == 'merge') && (baseSha != headSha)) {
-  // TODO(jwnimmer-tri) Enable me.
-  // bad_reasons.push('needs rebase onto latest master')
+  bad_reasons.push('When planning a "properly curated" merge commit, the PR must always be rebased onto latest master');
 }
 
 // List bad reasons (only) if there are any, otherwise list the good ones (only).
