@@ -40,15 +40,18 @@ _.each(review.sentiments, function(sentiment) {
 });
 
 // Tabulate the files under review.
+// Set the File Matrix group for 'dev' files
 var platformRequiredFiles = []
 var platformExemptFiles = []
+var completion_files = review.files;
 for (var i in review.files) {
   var file = review.files[i];
   var path = file["path"];
-  if (path.startsWith("drake/examples/Valkyrie")) {
+  if (path.includes("/dev/")) {
     platformExemptFiles.push(path);
-  } else if (path.includes("/dev/")) {
-    platformExemptFiles.push(path);
+    if (!("group" in file)) {
+      completion_files[i].group = "Dev Folders";
+    }
   } else {
     platformRequiredFiles.push(path);
   }
@@ -154,7 +157,8 @@ return {
   description: description,
   mergeStyle: mergeStyle,
   disableGitHubApprovals: true,
-  syncRequestedReviewers: false,  
+  syncRequestedReviewers: false,
+  files: completion_files,
   debug: {approvals: approvals, baseSha: baseSha, headSha: headSha,
           defaultSquashCommitMessage: defaultSquashCommitMessage,
           platformExemptFiles: platformExemptFiles,
