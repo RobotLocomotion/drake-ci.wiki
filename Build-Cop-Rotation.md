@@ -8,31 +8,25 @@
 * [Archived Schedules](#archived-schedules)
 
 ### Current Schedule
-
-* **2021-06-15**: [@avalenzu](https://github.com/avalenzu) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
-* **2021-06-22**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@ggould-tri](https://github.com/ggould-tri)
-* **2021-06-29**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@tri-ltyyu](https://github.com/tri-ltyyu)
-* **2021-07-05**: Holiday :us:
-* **2021-07-06**: [@avalenzu](https://github.com/avalenzu) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
-* **2021-07-13**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@rpoyner-tri](https://github.com/@rpoyner-tri)
-* **2021-07-20**:   [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI) and [@liangfok](https://github.com/liangfok)
-* **2021-07-27**: [@rpoyner-tri](https://github.com/rpoyner-tri) and [@ggould-tri](https://github.com/ggould-tri)
-* **2021-08-03**: [@avalenzu](https://github.com/avalenzu) and [@tri-ltyyu](https://github.com/tri-ltyyu)
-* **2021-08-10**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@DamrongGuoy](https://github.com/DamrongGuoy)
-* **2021-08-17**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@ggould-tri](https://github.com/ggould-tri)
-* **2021-08-24**: [@liangfok](https://github.com/liangfok) and [@rpoyner-tri](https://github.com/rpoyner-tri)
-* **2021-08-31**: [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI) and [@tri-ltyyu](https://github.com/tri-ltyyu)
-* **2021-09-06**: Holiday
-* **2021-09-07**: [@avalenzu](https://github.com/avalenzu) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
-* **2021-09-14**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
-* **2021-09-21**: [@ggould-tri](https://github.com/ggould-tri) and [@liangfok](https://github.com/liangfok)
 * **2021-09-28**: [@rpoyner-tri](https://github.com/rpoyner-tri) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)
+* **2021-10-05**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2021-10-12**: [@tri-ltyyu](https://github.com/tri-ltyyu) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)
+* **2021-10-19**: [@rpoyner-tri](https://github.com/rpoyner-tri) and [@liangfok](https://github.com/liangfok)  
+* **2021-10-26**: [@ggould-tri](https://github.com/ggould-tri) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
+* **2021-11-02**: [@liangfok](https://github.com/liangfok) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)
+* **2021-11-09**: [@tri-ltyyu](https://github.com/tri-ltyyu) and [@rpoyner-tri](https://github.com/rpoyner-tri)
+* **2021-11-16**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@ggould-tri](https://github.com/ggould-tri)
+* **2021-11-23**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
+* **2021-11-30**: [@ggould-tri](https://github.com/ggould-tri) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)
+* **2021-12-07**: [@liangfok](https://github.com/liangfok) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
+* **2021-12-14**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@rpoyner-tri](https://github.com/rpoyner-tri)
+* **2021-12-21**: [@tri-ltyyu](https://github.com/tri-ltyyu) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2021-12-28**: [@ggould-tri](https://github.com/ggould-tri) and [@DamrongGuoy](https://github.com/DamrongGuoy)
 
 ### Build Cop Roster
 
 GitHub                                                     | Slack
 -----------------------------------------------------------|---------------------
-[@avalenzu](https://github.com/avalenzu)                   | `@andres.valenzuela`
 [@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`
 [@DamrongGuoy](https://github.com/DamrongGuoy)             | `@Damrong`
 [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) | `@eric.cousineau`
