@@ -18,10 +18,10 @@
 * **2021-11-09**: [@tri-ltyyu](https://github.com/tri-ltyyu) and [@rpoyner-tri](https://github.com/rpoyner-tri)
 * **2021-11-16**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@ggould-tri](https://github.com/ggould-tri)
 * **2021-11-23**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
-* **2021-11-30**: [@ggould-tri](https://github.com/ggould-tri) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)
+* **2021-11-30**: [@ggould-tri](https://github.com/ggould-tri) and [@tri-ltyyu](https://github.com/tri-ltyyu)
 * **2021-12-07**: [@liangfok](https://github.com/liangfok) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
 * **2021-12-14**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@rpoyner-tri](https://github.com/rpoyner-tri)
-* **2021-12-21**: [@tri-ltyyu](https://github.com/tri-ltyyu) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2021-12-21**: [@BetsyMcPhail](https://github.com/BetsyMcPhail)and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
 * **2021-12-28**: [@liangfok](https://github.com/liangfok) and [@DamrongGuoy](https://github.com/DamrongGuoy)
 
 ### Build Cop Roster
