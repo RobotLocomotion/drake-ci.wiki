@@ -41,6 +41,7 @@ _.each(review.sentiments, function(sentiment) {
 
 // Tabulate the files under review.
 // Set the File Matrix group for 'dev' files
+// Set the File Matrix group for 'pydrake' files
 var platformRequiredFiles = []
 var platformExemptFiles = []
 var completion_files = review.files;
@@ -54,6 +55,11 @@ for (var i in review.files) {
     }
   } else {
     platformRequiredFiles.push(path);
+  }
+  if (path.includes("bindings/pydrake")) {
+    if (!("group" in file)) {
+      completion_files[i].group = "pydrake";
+    }
   }
 }
 
