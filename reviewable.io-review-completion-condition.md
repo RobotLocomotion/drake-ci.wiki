@@ -143,6 +143,18 @@ if (mergeStyle == 'merge') {
   }
 }
 
+// Check for release notes.
+var has_release_notes_label = false;
+for (var i in review.labels) {
+  var label = review.labels[i];
+  if (label.indexOf('release notes:') >= 0) {
+     has_release_notes_label = true;
+  }
+}
+if (!has_release_notes_label) {
+  bad_reasons.push('missing label for release notes');
+}
+
 // List bad reasons (only) if there are any, otherwise list the good ones (only).
 var description;
 if (bad_reasons.length > 0) {
