@@ -15,13 +15,13 @@
 * **2021-10-19**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@liangfok](https://github.com/liangfok)  
 * **2021-10-26**: [@ggould-tri](https://github.com/ggould-tri) and [@rpoyner-tri](https://github.com/rpoyner-tri)
 * **2021-11-02**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)
-* **2021-11-09**: [@tri-ltyyu](https://github.com/tri-ltyyu) and [@rpoyner-tri](https://github.com/rpoyner-tri)
+* **2021-11-09**: [@tri-ltyyu](https://github.com/tri-ltyyu) and [@svenevs](https://github.com/svenevs) 
 * **2021-11-16**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@ggould-tri](https://github.com/ggould-tri)
 * **2021-11-23**: [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
 * **2021-11-25**: Holiday
 * **2021-11-30**: [@ggould-tri](https://github.com/ggould-tri) and [@tri-ltyyu](https://github.com/tri-ltyyu)
 * **2021-12-07**: [@liangfok](https://github.com/liangfok) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
-* **2021-12-14**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@rpoyner-tri](https://github.com/rpoyner-tri)
+* **2021-12-14**: [@svenevs](https://github.com/svenevs) and [@rpoyner-tri](https://github.com/rpoyner-tri)
 * **2021-12-21**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@tri-ltyyu](https://github.com/tri-ltyyu)
 * **2021-12-28**: [@liangfok](https://github.com/liangfok) and [@DamrongGuoy](https://github.com/DamrongGuoy)
 
@@ -36,6 +36,7 @@ GitHub                                                     | Slack
 [@liangfok](https://github.com/liangfok)                   | `@liang.fok`
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`
+[@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell`
 [@tri-ltyyu](https://github.com/tri-ltyyu)                 | `@Lesley`
 
 ### Notes
