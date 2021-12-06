@@ -22,7 +22,8 @@
 * **2021-11-30**: [@ggould-tri](https://github.com/ggould-tri) and [@xuchenhan-tri](https://github.com/xuchenhan-tri)
 * **2021-12-07**: [@liangfok](https://github.com/liangfok) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
 * **2021-12-14**: [@svenevs](https://github.com/svenevs) and [@rpoyner-tri](https://github.com/rpoyner-tri)
-* **2021-12-21**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@tri-ltyyu](https://github.com/tri-ltyyu)
+* **2021-12-23 - 2022-01-03**: TRI Holiday
+* **2021-12-21**: [@BetsyMcPhail](https://github.com/BetsyMcPhail)
 * **2021-12-28**: [@liangfok](https://github.com/liangfok) and [@DamrongGuoy](https://github.com/DamrongGuoy)
 
 ### Build Cop Roster
