@@ -28,7 +28,7 @@
 ### Build Cop Roster
 
 GitHub                                                     | Slack               | Effective Working Timezone
------------------------------------------------------------|-------------------------------------------------
+-----------------------------------------------------------|---------------------|---------------------------
 [@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`     | ET
 [@DamrongGuoy](https://github.com/DamrongGuoy)             | `@Damrong`          | PT
 [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) | `@eric.cousineau`   | ET
