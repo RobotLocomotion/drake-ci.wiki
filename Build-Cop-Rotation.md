@@ -34,7 +34,7 @@ GitHub                                                     | Slack              
 [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) | `@eric.cousineau`   | ET
 [@ggould-tri](https://github.com/ggould-tri)               | `@ggould-tri`       | ET
 [@liangfok](https://github.com/liangfok)                   | `@liang.fok`        | ET
-[@mwoehlke-kitware (https://github.com/mwoehlke-kitware)   | `@mwoehlke-kitware` | ET
+[@mwoehlke-kitware](https://github.com/mwoehlke-kitware)   | `@mwoehlke-kitware` | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell` | ET
 [@tri-ltyyu](https://github.com/tri-ltyyu)                 | `@Lesley`           | ET
