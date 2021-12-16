@@ -27,18 +27,18 @@
 
 ### Build Cop Roster
 
-GitHub                                                     | Slack
------------------------------------------------------------|---------------------
-[@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`
-[@DamrongGuoy](https://github.com/DamrongGuoy)             | `@Damrong`
-[@EricCousineau-TRI](https://github.com/EricCousineau-TRI) | `@eric.cousineau`
-[@ggould-tri](https://github.com/ggould-tri)               | `@ggould-tri`
-[@liangfok](https://github.com/liangfok)                   | `@liang.fok`
-[@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`
-[@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`
-[@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell`
-[@tri-ltyyu](https://github.com/tri-ltyyu)                 | `@Lesley`
-[@xuchenhan-tri](https://github.com/xuchenhan-tri)         | `@Xuchen Han`
+GitHub                                                     | Slack               | Effective Working Timezone
+-----------------------------------------------------------|-------------------------------------------------
+[@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`     | ET
+[@DamrongGuoy](https://github.com/DamrongGuoy)             | `@Damrong`          | PT
+[@EricCousineau-TRI](https://github.com/EricCousineau-TRI) | `@eric.cousineau`   | ET
+[@ggould-tri](https://github.com/ggould-tri)               | `@ggould-tri`       | ET
+[@liangfok](https://github.com/liangfok)                   | `@liang.fok`        | ET
+[@mwoehlke-kitware (https://github.com/mwoehlke-kitware)   | `@mwoehlke-kitware` | ET
+[@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
+[@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell` | ET
+[@tri-ltyyu](https://github.com/tri-ltyyu)                 | `@Lesley`           | ET
+[@xuchenhan-tri](https://github.com/xuchenhan-tri)         | `@Xuchen Han`       | PT
 
 ### Notes
 
@@ -71,3 +71,4 @@ GitHub                                                     | Slack
 * [[Build Cop Rotation Q1 2021]]
 * [[Build Cop Rotation Q2 2021]]
 * [[Build Cop Rotation Q3 2021]]
+* [[Build Cop Rotation Q4 2021]]
