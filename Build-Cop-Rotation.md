@@ -13,7 +13,7 @@
 * **2021-12-23 - 2022-01-03**: TRI Holiday - No build cop coverage
 * **2022-01-04**:[@liangfok](https://github.com/liangfok) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) 
 * **2022-01-11**:[@BetsyMcPhail](https://github.com/BetsyMcPhail)and [@rpoyner-tri](https://github.com/rpoyner-tri)
-* **2022-01-18**:[@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@tri-ltyyu](https://github.com/tri-ltyyu)
+* **2022-01-18**:[@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and 
 * **2022-01-25**:[@ggould-tri](https://github.com/ggould-tri) and [@xuchenhan-tri](https://github.com/xuchenhan-tri)
 * **2022-02-01**:[@DamrongGuoy](https://github.com/DamrongGuoy) and [@svenevs](https://github.com/svenevs)
 * **2022-02-08**:[@rpoyner-tri](https://github.com/rpoyner-tri) and [@mwoehlke-kitware](https://github.com/mwoehlke-kitware)
@@ -21,7 +21,7 @@
 * **2022-02-22**:[@svenevs](https://github.com/svenevs) and [@ggould-tri](https://github.com/ggould-tri)
 * **2022-03-01**:[@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@xuchenhan-tri](https://github.com/xuchenhan-tri)
 * **2022-03-08**:[@liangfok](https://github.com/liangfok) and [@BetsyMcPhail](https://github.com/BetsyMcPhail)
-* **2022-03-15**:[@svenevs](https://github.com/svenevs) and [@tri-ltyyu](https://github.com/tri-ltyyu)
+* **2022-03-15**:[@svenevs](https://github.com/svenevs) and [@rpoyner-tri](https://github.com/rpoyner-tri)
 * **2022-03-22**:[@ggould-tri](https://github.com/ggould-tri) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) 
 * **2022-03-29**:[@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@DamrongGuoy](https://github.com/DamrongGuoy)
 
@@ -37,7 +37,6 @@ GitHub                                                     | Slack              
 [@mwoehlke-kitware](https://github.com/mwoehlke-kitware)   | `@mwoehlke-kitware` | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell` | ET
-[@tri-ltyyu](https://github.com/tri-ltyyu)                 | `@Lesley`           | ET
 [@xuchenhan-tri](https://github.com/xuchenhan-tri)         | `@Xuchen Han`       | PT
 
 ### Notes
