@@ -19,9 +19,10 @@ if (isMoratorium) {
 var platformReviewers = {'ericcousineau-tri' : true,
                          'ggould-tri' : true,
                          'jwnimmer-tri' : true, 
+                         'rpoyner-tri' : true,
                          'sammy-tri' : true,
                          'sherm1' : true, 
-                         'rpoyner-tri' : true,
+                         'xuchenhan-tri' : true,
                          'russtedrake' : true,
                          };
 
