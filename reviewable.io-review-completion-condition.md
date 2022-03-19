@@ -46,8 +46,14 @@ var platformExemptFiles = []
 var completion_files = review.files;
 for (var i in review.files) {
   var file = review.files[i];
+  var revisions = file["revisions"];
+  var currentRevision = revisions[revisions.length - 1];
+  var reverted = currentRevision["reverted"];
   var path = file["path"];
-  if (path.includes("/dev/")) {
+  if (reverted) {
+    // They do not require any code reviews.
+    completion_files[i].group = "Reverted";
+  } else if (path.includes("/dev/")) {
     platformExemptFiles.push(path);
     if (!("group" in file)) {
       completion_files[i].group = "Dev Folders";
