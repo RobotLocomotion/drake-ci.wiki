@@ -22,8 +22,8 @@
 * **2022-05-24**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) 
 * **2022-05-31**: [@svenevs](https://github.com/svenevs) and [@ggould-tri](https://github.com/ggould-tri)
 * **2022-06-07**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@liangfok](https://github.com/liangfok)
-* **2022-06-14**: [@xuchenhan-tri](https://github.com/xuchenhan-tri) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) 
-* **2022-06-21**: [@svenevs](https://github.com/svenevs) and [@xuchenhan-tri](https://github.com/xuchenhan-tri)
+* **2022-06-14**: [@xuchenhan-tri](https://github.com/xuchenhan-tri) and [@svenevs](https://github.com/svenevs)
+* **2022-06-21**: [@xuchenhan-tri](https://github.com/xuchenhan-tri) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
 * **2022-06-28**: [@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@rpoyner-tri](https://github.com/rpoyner-tri)
 
 ### Build Cop Roster
