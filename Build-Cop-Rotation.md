@@ -8,23 +8,23 @@
 * [Archived Schedules](#archived-schedules)
 
 ### Current Schedule
-* **2022-03-15**:[@svenevs](https://github.com/svenevs) and [@rpoyner-tri](https://github.com/rpoyner-tri)
-* **2022-03-22**:[@ggould-tri](https://github.com/ggould-tri) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) 
-* **2022-03-29**:[@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@DamrongGuoy](https://github.com/DamrongGuoy)
-
-* **2022-04-05**: [@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@xuchenhan-tri](https://github.com/xuchenhan-tri)
-* **2022-04-12**: [@rpoyner-tri](https://github.com/rpoyner-tri) and [@ggould-tri](https://github.com/ggould-tri)
-* **2022-04-19**: [@svenevs](https://github.com/svenevs) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) 
-* **2022-04-26**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@liangfok](https://github.com/liangfok)
-* **2022-05-03**: [@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@DamrongGuoy](https://github.com/DamrongGuoy)
-* **2022-05-10**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@svenevs](https://github.com/svenevs)
-* **2022-05-17**: [@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@rpoyner-tri](https://github.com/rpoyner-tri)
-* **2022-05-24**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) 
-* **2022-05-31**: [@svenevs](https://github.com/svenevs) and [@ggould-tri](https://github.com/ggould-tri)
-* **2022-06-07**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@liangfok](https://github.com/liangfok)
-* **2022-06-14**: [@xuchenhan-tri](https://github.com/xuchenhan-tri) and [@svenevs](https://github.com/svenevs)
 * **2022-06-21**: [@xuchenhan-tri](https://github.com/xuchenhan-tri) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
 * **2022-06-28**: [@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@rpoyner-tri](https://github.com/rpoyner-tri)
+July 4 and 5: TRI Holiday
+* **2022-07-06**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) 
+* **2022-07-12**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2022-07-19**: [@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@rpoyner-tri](https://github.com/rpoyner-tri) 
+* **2022-07-26**: [@svenevs](https://github.com/svenevs) and [@ggould-tri](https://github.com/ggould-tri)  
+* **2022-08-02**: [@DamrongGuoy](https://github.com/DamrongGuoy) and [@liangfok](https://github.com/liangfok)
+* **2022-08-09**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)   
+* **2022-08-16**: [@rpoyner-tri](https://github.com/rpoyner-tri) and [@EricCousineau-TRI](https://github.com/EricCousineau-TRI)
+* **2022-08-23**: [@mwoehlke-kitware](https://github.com/mwoehlke-kitware) and [@ggould-tri](https://github.com/ggould-tri)  
+* **2022-08-30**: [@svenevs](https://github.com/svenevs) and [@xuchenhan-tri](https://github.com/xuchenhan-tri)  
+Sept 5: Holiday
+* **2022-09-06**: [@rpoyner-tri](https://github.com/rpoyner-tri) and [@liangfok](https://github.com/liangfok)
+* **2022-09-13**: [@BetsyMcPhail](https://github.com/BetsyMcPhail) and [@DamrongGuoy](https://github.com/DamrongGuoy)
+* **2022-09-20**: [@xuchenhan-tri](https://github.com/xuchenhan-tri) and [@mwoehlke-kitware](https://github.com/mwoehlke-kitware)
+* **2022-09-27**: [@svenevs](https://github.com/svenevs) and [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)
 
 ### Build Cop Roster
 
