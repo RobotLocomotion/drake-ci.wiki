@@ -10,7 +10,6 @@
 ### Current Schedule
 * **2022-09-20**: `@Xuchen Han` and `@mwoehlke-kitware`
 * **2022-09-27**: `@Stephen McDowell`and `@sean.curtis`
-
 * **2022-10-04**: `@betsymcphail` and `@liang.fok`
 * **2022-10-11**: `@ggould-tri` and `@eric.cousineau`
 * **2022-10-18**: `@Stephen McDowell` and `@Xuchen Han`
