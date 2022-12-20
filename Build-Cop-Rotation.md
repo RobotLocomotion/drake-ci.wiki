@@ -53,10 +53,6 @@ GitHub                                                     | Slack              
 
 ### Archived Schedules
 
-* [[Build Cop Rotation Q1 2018]]
-* [[Build Cop Rotation Q2 2018]]
-* [[Build Cop Rotation Q3 2018]]
-* [[Build Cop Rotation Q4 2018]]
 * [[Build Cop Rotation Q1 2019]]
 * [[Build Cop Rotation Q2 2019]]
 * [[Build Cop Rotation Q3 2019]]
