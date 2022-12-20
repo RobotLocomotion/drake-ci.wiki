@@ -79,3 +79,4 @@ GitHub                                                     | Slack              
 * [[Build Cop Rotation Q1 2022]]
 * [[Build Cop Rotation Q2 2022]]
 * [[Build Cop Rotation Q3 2022]]
+* [[Build Cop Rotation Q4 2022]]
