@@ -8,26 +8,24 @@
 * [Archived Schedules](#archived-schedules)
 
 ### Current Schedule
-* **2022-09-20**: `@Xuchen Han` and `@mwoehlke-kitware`
-* **2022-09-27**: `@Stephen McDowell`and `@sean.curtis`
-* **2022-10-04**: `@betsymcphail` and `@liang.fok`
-* **2022-10-11**: `@ggould-tri` and `@eric.cousineau`
-* **2022-10-18**: `@Stephen McDowell` and `@Xuchen Han`
-* **2022-10-25**: `@mwoehlke-kitware` and `@sean.curtis`
-* **2022-11-01**: `@Damrong` and `@ggould-tri`
-* **2022-11-08**: `@Stephen McDowell` and `@rpoyner-tri`
-* **2022-11-15**: `@liang.fok` and `@Xuchen Han`
-* **2022-11-22** and **2022-11-28**: `@betsymcphail`
 
-*TRI Holiday 2022-11-23 to 2022-11-25, no buildcop coverage*
-
-* **2022-11-29**: `@Damrong` and `@sean.curtis`
-* **2022-12-06**: `@Stephen McDowell` and `@eric.cousineau`
-* **2022-12-13**: `@mwoehlke-kitware` and `@rpoyner-tri`
-* **2022-12-20** and **2022-12-21**: `@betsymcphail`
+* **2022-12-20**, **2022-12-21**: `@betsymcphail`
 
 *TRI Holiday 2022-12-22 to 2023-01-02, no buildcop coverage*
 
+* **2023-01-03**: `@Damrong` and `@ggould-tri`
+* **2023-01-10**: `@rpoyner-tri` and `@eric.cousineau`
+* **2023-01-17**: `@Stephen McDowell` and `@Xuchen Han`
+* **2023-01-24**: `@mwoehlke-kitware` and `@sean.curtis`
+* **2023-01-31**: `@betsymcphail` and `@liang.fok`
+* **2023-02-07**: `@Stephen McDowell` and `@rpoyner-tri`
+* **2023-02-14**: `@Damrong` and `@Xuchen Han`
+* **2023-02-21**: `@liang.fok`and `@sean.curtis`
+* **2023-02-28**: `@betsymcphail` and `@eric.cousineau`
+* **2023-03-07**: `@mwoehlke-kitware` and `@ggould-tri`
+* **2023-03-14**: `@betsymcphail` and `@rpoyner-tri`
+* **2023-03-21**: `@Damrong` and `@sean.curtis`
+* **2023-03-28**: `@Stephen McDowell` and `@eric.cousineau`
 
 ### Build Cop Roster
 
