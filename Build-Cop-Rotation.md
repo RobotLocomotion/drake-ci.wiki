@@ -13,8 +13,8 @@
 
 *TRI Holiday 2022-12-22 to 2023-01-02, no buildcop coverage*
 
-* **2023-01-03**: `@Damrong` and `@ggould-tri`
-* **2023-01-10**: `@rpoyner-tri` and `@eric.cousineau`
+* **2023-01-03**: `@rpoyner-tri` and `@ggould-tri`
+* **2023-01-10**: `@Damrong` and `@eric.cousineau`
 * **2023-01-17**: `@Stephen McDowell` and `@Xuchen Han`
 * **2023-01-24**: `@mwoehlke-kitware` and `@sean.curtis`
 * **2023-01-31**: `@betsymcphail` and `@liang.fok`
