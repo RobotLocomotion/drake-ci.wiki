@@ -19,12 +19,12 @@
 * **2023-01-24**: `@mwoehlke-kitware` and `@sean.curtis`
 * **2023-01-31**: `@betsymcphail` and `@liang.fok`
 * **2023-02-07**: `@Stephen McDowell` and `@rpoyner-tri`
-* **2023-02-14**: `@Damrong` and `@Xuchen Han`
+* **2023-02-14**: `@William Allen` and `@Xuchen Han`
 * **2023-02-21**: `@liang.fok`and `@sean.curtis`
 * **2023-02-28**: `@betsymcphail` and `@eric.cousineau`
 * **2023-03-07**: `@mwoehlke-kitware` and `@ggould-tri`
 * **2023-03-14**: `@betsymcphail` and `@rpoyner-tri`
-* **2023-03-21**: `@Damrong` and `@sean.curtis`
+* **2023-03-21**: `@Damrong` and `@William Allen`
 * **2023-03-28**: `@Stephen McDowell` and `@eric.cousineau`
 
 ### Build Cop Roster
@@ -40,6 +40,7 @@ GitHub                                                     | Slack              
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
 [@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell` | ET
+[@williamjallen](https://github.com/williamjallen          | `@William Allen`    | ET
 [@xuchenhan-tri](https://github.com/xuchenhan-tri)         | `@Xuchen Han`       | PT
 
 ### Notes
