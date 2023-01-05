@@ -40,7 +40,7 @@ GitHub                                                     | Slack              
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
 [@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell` | ET
-[@williamjallen](https://github.com/williamjallen          | `@William Allen`    | ET
+[@williamjallen](https://github.com/williamjallen)         | `@William Allen`    | ET
 [@xuchenhan-tri](https://github.com/xuchenhan-tri)         | `@Xuchen Han`       | PT
 
 ### Notes
