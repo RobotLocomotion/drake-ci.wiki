@@ -24,7 +24,7 @@
 * **2023-02-28**: `@betsymcphail` and `@eric.cousineau`
 * **2023-03-07**: `@mwoehlke-kitware` and `@ggould-tri`
 * **2023-03-14**: `@betsymcphail` and `@Damrong`
-* **2023-03-21**: `@rpoyner-tri` and `@William Allen`
+* **2023-03-21**: `@rpoyner-tri` and `@betsymcphail`
 * **2023-03-28**: `@liang.fok` and `@eric.cousineau`
 
 ### Build Cop Roster
