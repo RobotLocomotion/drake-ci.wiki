@@ -19,7 +19,7 @@
 * **2023-05-09**: `@ggould-tri` and `@Xuchen Han`
 * **2023-05-16**: `@mwoehlke-kitware` and `@Damrong`
 * **2023-05-23**: `@betsymcphail` and `@liang.fok`
-* **2023-05-30**: `@Stephen McDowell`
+* **2023-05-30**: `@Stephen McDowell` and `@betsymcphail`
 * **2023-06-06**: `@mwoehlke-kitware` and `@ggould-tri`
 * **2023-06-13**: `@Stephen McDowell` and `@eric.cousineau`
 * **2023-06-20**: `@betsymcphail` and `@Damrong`
