@@ -17,12 +17,13 @@
 * **2023-11-07**: `@betsymcphail` and `@eric.cousineau` 
 * **2023-11-14**: `@Stephen McDowell` and `@eric.cousineau`
 * **2023-11-21**: `@mwoehlke-kitware` and `@Xuchen Han` 
-* **2023-11-23** : Holiday
+* **2023-11-22** and **2023-11-23**  : Holiday
 * **2023-11-28**: `@betsymcphail` and `@liang.fok`
 * **2023-12-05**: `@Stephen McDowell` and `@rpoyner-tri` 
 * **2023-12-12**: `@mwoehlke-kitware` and `@Damrong`
 * **2023-12-19**: `@betsymcphail` and `@ggould-tri`
-* **2023-12-26**: TBD
+* **2023-12-21** through **2023-12-29**: Holiday
+
 ### Build Cop Roster
 
 GitHub                                                     | Slack               | Effective Working Timezone
