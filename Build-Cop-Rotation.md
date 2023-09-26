@@ -9,22 +9,20 @@
 
 ### Current Schedule
 
-* **2023-06-27**: `@Xuchen Han` and `@ggould-tri`
-* **2023-07-04**: Holiday
-* **2023-07-05**: `@rpoyner-tri` and `@mwoehlke-kitware`
-* **2023-07-11**: `@betsymcphail` and `@liang.fok`
-* **2023-07-18**: `@Damrong` and `@Stephen McDowell`
-* **2023-07-25**: `@Xuchen Han` and `@eric.cousineau`
-* **2023-08-01**: `@mwoehlke-kitware` and `@ggould-tri`
-* **2023-08-08**: `@rpoyner-tri` and `@Stephen McDowell`
-* **2023-08-15**: `@betsymcphail` and `@eric.cousineau`
-* **2023-08-22**: `@Damrong` and `@liang.fok`
-* **2023-08-29**: `@Xuchen Han` and `@ggould-tri`
-* **2023-09-05**: `@Stephen McDowell` and `@eric.cousineau`
-* **2023-09-12**: `@rpoyner-tri` and `@betsymcphail`
-* **2023-09-19**: `@Xuchen Han` and `@mwoehlke-kitware`
 * **2023-09-26**: `@Damrong` and `@liang.fok`
-
+* **2023-10-03**: `@betsymcphail` and `@ggould-tri`
+* **2023-10-17**: `@mwoehlke-kitware` and `@rpoyner-tri` 
+* **2023-10-24**: `@Xuchen Han` and `@liang.fok`
+* **2023-10-31**: `@Stephen McDowell` and `@Damrong`
+* **2023-11-07**: `@betsymcphail` and `@eric.cousineau` 
+* **2023-11-14**: `@Stephen McDowell` and `@eric.cousineau`
+* **2023-11-21**: `@mwoehlke-kitware` and `@Xuchen Han` 
+**2023-11-23** : Holiday
+* **2023-11-28**: `@betsymcphail` and `@liang.fok`
+* **2023-12-05**: `@Stephen McDowell` and `@rpoyner-tri` 
+* **2023-12-12**: `@mwoehlke-kitware` and `@Damrong`
+* **2023-12-19**: `@betsymcphail` and `@ggould-tri`
+* **2023-12-26**: TBD
 ### Build Cop Roster
 
 GitHub                                                     | Slack               | Effective Working Timezone
@@ -38,7 +36,6 @@ GitHub                                                     | Slack              
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
 [@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell` | ET
-[@williamjallen](https://github.com/williamjallen)         | `@William Allen`    | ET
 [@xuchenhan-tri](https://github.com/xuchenhan-tri)         | `@Xuchen Han`       | PT
 
 ### Notes
