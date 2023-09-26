@@ -17,7 +17,7 @@
 * **2023-11-07**: `@betsymcphail` and `@eric.cousineau` 
 * **2023-11-14**: `@Stephen McDowell` and `@eric.cousineau`
 * **2023-11-21**: `@mwoehlke-kitware` and `@Xuchen Han` 
-**2023-11-23** : Holiday
+* **2023-11-23** : Holiday
 * **2023-11-28**: `@betsymcphail` and `@liang.fok`
 * **2023-12-05**: `@Stephen McDowell` and `@rpoyner-tri` 
 * **2023-12-12**: `@mwoehlke-kitware` and `@Damrong`
