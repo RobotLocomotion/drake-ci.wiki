@@ -9,6 +9,8 @@
 
 ### Current Schedule
 
+* **2023-09-26**: `@Damrong` and `@liang.fok`
+* **2023-10-03**: `@betsymcphail` and `@ggould-tri`
 * **2023-10-10**: `@mwoehlke-kitware` and `@rpoyner-tri` 
 * **2023-10-17**: `@Xuchen Han` and `@liang.fok`
 * **2023-10-24**: `@Stephen McDowell` and `@Damrong`
