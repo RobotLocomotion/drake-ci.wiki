@@ -22,8 +22,8 @@
 * **2023-11-28**: `@betsymcphail` and `@liang.fok`
 * **2023-12-05**: `@Stephen McDowell` and `@rpoyner-tri` 
 * **2023-12-12**: `@mwoehlke-kitware` and `@Damrong`
-* **2023-12-19**: `@betsymcphail` and `@ggould-tri`
-* **2023-12-21** through **2023-12-29**: Holiday
+* **2023-12-19** and **2023-12-20**: `@betsymcphail` and `@ggould-tri`
+* **2023-12-21** through **2024-01-01**: Holiday
 
 ### Build Cop Roster
 
