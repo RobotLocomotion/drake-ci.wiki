@@ -21,8 +21,8 @@
 * **2024-02-20**: `@mwoehlke-kitware` and `@ggould-tri`
 * **2024-02-27**: `@sean.curtis` and `@Damrong`
 * **2024-03-05**: ``@betsymcphail`` and `@rpoyner-tri`
-* **2024-03-12**: `@liang.fok` and `@Xuchen Han`
-* **2024-03-19**: `@Stephen McDowell` and `@sean.curtis`
+* **2024-03-12**: `@liang.fok` and `@sean.curtis`
+* **2024-03-19**: `@Stephen McDowell` and `@Xuchen Han`
 * **2024-03-26**: `@Xuchen Han` and `@eric.cousineau`
 
 
