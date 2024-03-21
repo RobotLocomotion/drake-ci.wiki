@@ -9,21 +9,22 @@
 
 ### Current Schedule
 
-* **2023-12-19** and **2023-12-20**: `@betsymcphail` and `@ggould-tri`
-* **2023-12-21** through **2024-01-01**: Holiday
-* **2024-01-02**: `@Stephen McDowell` and `@eric.cousineau`
-* **2024-01-09**: ``@betsymcphail`` and  `@Damrong`
-* **2024-01-16**: `@mwoehlke-kitware` and `@ggould-tri`
-* **2024-01-23**: `@liang.fok` and `@rpoyner-tri`
-* **2024-01-30**: `@sean.curtis` and `@mwoehlke-kitware`
-* **2024-02-06**: `@Stephen McDowell` and `@Damrong`
-* **2024-02-13**: ``@betsymcphail`` and `@eric.cousineau`
-* **2024-02-20**: `@mwoehlke-kitware` and `@ggould-tri`
-* **2024-02-27**: `@sean.curtis` and `@Damrong`
-* **2024-03-05**: ``@betsymcphail`` and `@rpoyner-tri`
-* **2024-03-12**: `@liang.fok` and `@sean.curtis`
-* **2024-03-19**: `@Stephen McDowell` and `@Xuchen Han`
+* **2024-03-19**: `@betsymcphail` and `@Xuchen Han`
 * **2024-03-26**: `@Xuchen Han` and `@eric.cousineau`
+
+* **2024-04-02**: `@Damrong` and `@ggould-tri`
+* **2024-04-09**: `@betsymcphail` and `@liang.fok` 
+* **2024-04-16**: `@rpoyner-tri` and `@sean.curtis`
+* **2024-04-23**: `@mwoehlke-kitware` and `@Xuchen Han`
+* **2024-04-30**: `@eric.cousineau` and `@liang.fok` 
+* **2024-05-07**: `@Damrong` and `@sean.curtis`
+* **2024-05-14**: `@betsymcphail` and `@ggould-tri`
+* **2024-05-21**: `@rpoyner-tri` and `@eric.cousineau`
+* **2024-05-28**: `@mwoehlke-kitware` and `@sean.curtis`
+* **2024-06-04**: `@Xuchen Han` and `@liang.fok` 
+* **2024-06-11**: `@Damrong` and `@ggould-tri`
+* **2024-06-18**: `@mwoehlke-kitware` and `@rpoyner-tri`
+* **2024-06-25**: `@betsymcphail` and `@eric.cousineau`
 
 
 ### Build Cop Roster
