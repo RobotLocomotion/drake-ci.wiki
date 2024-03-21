@@ -50,11 +50,8 @@ GitHub                                                     | Slack              
 
 ### Archived Schedules
 
-* [[Build Cop Rotation Q1 2022]]
-* [[Build Cop Rotation Q2 2022]]
-* [[Build Cop Rotation Q3 2022]]
-* [[Build Cop Rotation Q4 2022]]
 * [[Build Cop Rotation Q1 2023]]
 * [[Build Cop Rotation Q2 2023]]
 * [[Build Cop Rotation Q3 2023]]
 * [[Build Cop Rotation Q4 2023]]
+* [[Build Cop Rotation Q1 2024]]
