@@ -38,7 +38,6 @@ GitHub                                                     | Slack              
 [@mwoehlke-kitware](https://github.com/mwoehlke-kitware)   | `@mwoehlke-kitware` | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
-[@svenevs](https://github.com/svenevs)                     | `@Stephen McDowell` | ET
 [@xuchenhan-tri](https://github.com/xuchenhan-tri)         | `@Xuchen Han`       | PT
 
 ### Notes
