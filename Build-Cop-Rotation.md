@@ -11,7 +11,6 @@
 
 * **2024-03-19**: `@betsymcphail` and `@Xuchen Han`
 * **2024-03-26**: `@Xuchen Han` and `@eric.cousineau`
-
 * **2024-04-02**: `@Damrong` and `@ggould-tri`
 * **2024-04-09**: `@betsymcphail` and `@liang.fok` 
 * **2024-04-16**: `@rpoyner-tri` and `@sean.curtis`
