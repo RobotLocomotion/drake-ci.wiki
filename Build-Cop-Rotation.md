@@ -19,7 +19,7 @@
 * **2024-08-06**: `@mwoehlke-kitware`  and `@liang.fok` 
 * **2024-08-13**: `@William Allen` and `@rpoyner-tri` 
 * **2024-08-20**: `@sean.curtis` and `@Xuchen Han`
-* **2024-08-27**: `@William Allen` and `@ggould-tri`
+* **2024-08-27**: `@William Allen` and `@Damrong`
 * **2024-09-03**: `@sean.curtis` and `@Xuchen Han`
 * **2024-09-10**: `@mwoehlke-kitware` and `@eric.cousineau` 
 * **2024-09-17**: `@William Allen` and `@Damrong`
