@@ -36,6 +36,7 @@ GitHub                                                     | Slack              
 [@ggould-tri](https://github.com/ggould-tri)               | `@ggould-tri`       | ET
 [@liangfok](https://github.com/liangfok)                   | `@liang.fok`        | ET
 [@mwoehlke-kitware](https://github.com/mwoehlke-kitware)   | `@mwoehlke-kitware` | ET
+[@nicolecheetham](https://github.com/nicolecheetham)       | `@NicoleC`          | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
 [@williamjallen](https://github.com/williamjallen)         | `@William Allen`    | ET
