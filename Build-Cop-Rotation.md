@@ -12,8 +12,8 @@
 * **2024-09-24**: `@ggould-tri` and `@rpoyner-tri` 
 * **2024-10-01**: `@betsymcphail` and `@liang.fok` 
 * **2024-10-08**: `@NicoleC` and `@rpoyner-tri`
-* **2024-10-15**: `@William Allen` and `@Xuchen Han`
-* **2024-10-22**: `@mwoehlke-kitware` and `@sean.curtis`
+* **2024-10-15**: `@William Allen` and `@sean.curtis`
+* **2024-10-22**: `@mwoehlke-kitware` and `@Xuchen Han`
 * **2024-10-29**: `@Damrong` and `@eric.cousineau` 
 * **2024-11-05**: `@NicoleC` and `@liang.fok` 
 * **2024-11-12**: `@betsymcphail` and `@rpoyner-tri`
