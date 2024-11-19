@@ -17,7 +17,7 @@
 * **2024-10-29**: `@Damrong` and `@eric.cousineau` 
 * **2024-11-05**: `@NicoleC` and `@liang.fok` 
 * **2024-11-12**: `@betsymcphail` and `@rpoyner-tri`
-* **2024-11-19**: `@mwoehlke-kitware` and `@Xuchen Han`
+* **2024-11-19**: `@betsymcphail` and `@Xuchen Han`
 * **2024-11-26**: `@Damrong` and `@sean.curtis`
 * **2024-11-27 - 2024-11-28**: TRI holiday, no buildcop coverage
 * **2024-12-03**: `@NicoleC` and `@eric.cousineau` 
