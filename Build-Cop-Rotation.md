@@ -23,7 +23,7 @@
 * **2025-02-25**: `@TylerYankee` and `@betsymcphail` 
 * **2025-03-04**: `@ggould-tri` and `@Xuchen Han`
 * **2025-03-11**: `@betsymcphail` and `@rpoyner-tri` 
-* **2025-03-18**: `@NicoleC` and `@sean.curtis`
+* **2025-03-18**: `@betsymcphail` and `@sean.curtis`
 * **2025-03-25**: `@William Allen` and `@eric.cousineau` 
 
 ### Build Cop Roster
