@@ -24,12 +24,13 @@
 * **2025-03-04**: `@ggould-tri` and `@Xuchen Han`
 * **2025-03-11**: `@betsymcphail` and `@rpoyner-tri` 
 * **2025-03-18**: `@betsymcphail` and `@sean.curtis`
-* **2025-03-25**: `@William Allen` and `@eric.cousineau` 
+* **2025-03-25**: `@Aiden McCormack` and `@eric.cousineau` 
 
 ### Build Cop Roster
 
 GitHub                                                     | Slack               | Effective Working Timezone
 -----------------------------------------------------------|---------------------|---------------------------
+[@Aiden2244](https://github.com/Aiden2244)                 | `@Aiden McCormack`  | ET
 [@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`     | ET
 [@DamrongGuoy](https://github.com/DamrongGuoy)             | `@Damrong`          | PT
 [@EricCousineau-TRI](https://github.com/EricCousineau-TRI) | `@eric.cousineau`   | ET
@@ -38,7 +39,6 @@ GitHub                                                     | Slack              
 [@mwoehlke-kitware](https://github.com/mwoehlke-kitware)   | `@mwoehlke-kitware` | ET
 [@nicolecheetham](https://github.com/nicolecheetham)       | `@NicoleC`          | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
-[@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
 [@tyler-yankee](https://github.com/tyler-yankee)           | `@TylerYankee`      | ET
 [@xuchenhan-tri](https://github.com/xuchenhan-tri)         | `@Xuchen Han`       | PT
