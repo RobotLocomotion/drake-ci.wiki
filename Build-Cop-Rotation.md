@@ -9,22 +9,20 @@
 
 ### Current Schedule
 
-* **2024-12-10**: `@William Allen` and `@liang.fok` 
-* **2024-12-17**: `@betsymcphail` and `@rpoyner-tri`
-* **2024-12-23 - 2025-01-01**: TRI holiday, no buildcop coverage
-* **2025-01-02**: `@betsymcphail` and `@sean.curtis`
-* **2025-01-07**: `@ggould-tri` and `@rpoyner-tri` 
-* **2025-01-14**: `@betsymcphail` and `@liang.fok` 
-* **2025-01-21**: `@William Allen` and `@Xuchen Han`
-* **2025-01-28**: `@sean.curtis` and `@eric.cousineau`
-* **2025-02-04**: `@William Allen` and `@TylerYankee`
-* **2025-02-11**: `@betsymcphail` and `@rpoyner-tri` 
-* **2025-02-18**: `@TylerYankee` and `@liang.fok` 
-* **2025-02-25**: `@TylerYankee` and `@betsymcphail` 
-* **2025-03-04**: `@ggould-tri` and `@Xuchen Han`
-* **2025-03-11**: `@betsymcphail` and `@rpoyner-tri` 
-* **2025-03-18**: `@betsymcphail` and `@sean.curtis`
 * **2025-03-25**: `@Aiden McCormack` and `@eric.cousineau` 
+* **2025-04-01**: `@TylerYankee` and `@ggould-tri`
+* **2025-04-08**: `@betsymcphail` and `@rpoyner-tri`
+* **2025-04-15**: `@Aiden McCormack` and `@sean.curtis`
+* **2025-04-23**: `@liang.fok` and `@Xuchen Han`
+* **2025-04-29**: `@betsymcphail` and `@rpoyner-tri`
+* **2025-05-06**: `@Aiden McCormack` and `@ggould-tri`
+* **2025-05-13**: `@TylerYankee` and `@Xuchen Han`
+* **2025-05-20**: `@liang.fok` and `@sean.curtis`
+* **2025-05-27**: `@Aiden McCormack` and `@rpoyner-tri`
+* **2025-06-03**: `@TylerYankee` and `@Xuchen Han`
+* **2025-06-10**: `@betsymcphail` and `@ggould-tri`
+* **2025-06-17**: `@Aiden McCormack` and `@liang.fok`
+* **2025-06-24**: `@TylerYankee` and `@sean.curtis`
 
 ### Build Cop Roster
 
