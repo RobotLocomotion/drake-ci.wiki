@@ -54,3 +54,4 @@ GitHub                                                     | Slack              
 * [[Build Cop Rotation Q2 2024]]
 * [[Build Cop Rotation Q3 2024]]
 * [[Build Cop Rotation Q4 2024]]
+* [[Build Cop Rotation Q1 2025]]
