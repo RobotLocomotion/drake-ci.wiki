@@ -33,11 +33,8 @@ GitHub                                                     | Slack              
 [@Aiden2244](https://github.com/Aiden2244)                 | `@Aiden McCormack`  | ET
 [@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`     | ET
 [@DamrongGuoy](https://github.com/DamrongGuoy)             | `@Damrong`          | PT
-[@EricCousineau-TRI](https://github.com/EricCousineau-TRI) | `@eric.cousineau`   | ET
 [@ggould-tri](https://github.com/ggould-tri)               | `@ggould-tri`       | ET
 [@liangfok](https://github.com/liangfok)                   | `@liang.fok`        | ET
-[@mwoehlke-kitware](https://github.com/mwoehlke-kitware)   | `@mwoehlke-kitware` | ET
-[@nicolecheetham](https://github.com/nicolecheetham)       | `@NicoleC`          | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
 [@tyler-yankee](https://github.com/tyler-yankee)           | `@TylerYankee`      | ET
