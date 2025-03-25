@@ -32,7 +32,6 @@ GitHub                                                     | Slack              
 -----------------------------------------------------------|---------------------|---------------------------
 [@Aiden2244](https://github.com/Aiden2244)                 | `@Aiden McCormack`  | ET
 [@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`     | ET
-[@DamrongGuoy](https://github.com/DamrongGuoy)             | `@Damrong`          | PT
 [@ggould-tri](https://github.com/ggould-tri)               | `@ggould-tri`       | ET
 [@liangfok](https://github.com/liangfok)                   | `@liang.fok`        | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
