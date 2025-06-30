@@ -11,6 +11,7 @@
 
 * **2025-06-24**: `@tyler.yankee` and `@sean.curtis`
 * **2025-07-01**: `@betsymcphail`and `@ggould-tri`
+* **2025-07-02** to **2025-07-04**: TRI Holiday
 * **2025-07-08**: `@Aiden McCormack` and `@Xuchen Han`
 * **2025-07-15**: `@tyler.yankee`and `@liang.fok`
 * **2025-07-22**: `@rpoyner-tri` and `@sean.curtis`
