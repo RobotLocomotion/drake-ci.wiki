@@ -15,16 +15,27 @@ if (isMoratorium) {
   bad_reasons.push('moratorium on merges is in effect');
 }
 
+var pendingReviewers = {};
+var author_username = review.pullRequest.author.username;
+
 // Keep this list sync'd with https://drake.mit.edu/developers.html
 var platformReviewers = {'ericcousineau-tri' : true,
                          'ggould-tri' : true,
                          'jwnimmer-tri' : true, 
                          'rpoyner-tri' : true,
                          'sammy-tri' : true,
+                         'seancurtis-tri' : true,
                          'sherm1' : true, 
                          'xuchenhan-tri' : true,
                          'russtedrake' : true,
                          };
+
+// To discuss this list, ask #buildcop in drakedevelopers slack.
+var jenkinsReviewers = {'betsymcphail': true,
+                        'mwoehlke-kitware': true,
+                        'tyler-yankee': true,
+                        'jwnimmer-tri': true,
+                        };
 
 // Tabulate the emoji approvals.
 var approvals = {};
@@ -39,10 +50,12 @@ _.each(review.sentiments, function(sentiment) {
 });
 
 // Tabulate the files under review.
-// Set the File Matrix group for 'dev' files
-// Set the File Matrix group for 'pydrake' files
+// Set the File Matrix group for '.jenkins' files.
+// Set the File Matrix group for 'dev' files.
+// Set the File Matrix group for 'pydrake' files.
 var platformRequiredFiles = []
 var platformExemptFiles = []
+var jenkinsRequiredFiles = []
 var completion_files = review.files;
 for (var i in review.files) {
   var file = review.files[i];
@@ -58,6 +71,10 @@ for (var i in review.files) {
     if (!("group" in file)) {
       completion_files[i].group = "Dev Folders";
     }
+  } else if (path.startsWith(".jenkins/")) {
+    jenkinsRequiredFiles.push(path);
+    platformExemptFiles.push(path);
+      completion_files[i].group = "Jenkins";
   } else {
     platformRequiredFiles.push(path);
   }
@@ -84,6 +101,7 @@ if (unresolved === 0) {
 
 // Check that every assignee has approved.
 var platformReviewerAssigned = false;
+var jenkinsReviewerAssigned = false;
 var assignees = review.pullRequest.assignees;
 var good_assignees = [];
 var bad_assignees = [];
@@ -97,10 +115,16 @@ for (var i in assignees) {
   } else {
     displayName = username;
   }
+  if (jenkinsReviewers[key]) {
+    jenkinsReviewerAssigned = true;
+  }
   if (approvals[key]) {
     good_assignees.push(displayName);
   } else {
     bad_assignees.push(displayName);
+    if (review.numUnresolvedDiscussions == 0) {
+      pendingReviewers[username] = {'username': username};
+    }
   }
 }
 if (good_assignees.length > 0) {
@@ -112,10 +136,23 @@ if (bad_assignees.length > 0) {
 
 // Check for platform reviewer approval (when required).
 if (platformRequiredFiles.length == 0) {
-  good_reasons.push("exempt from platform review")
+  good_reasons.push("exempt from platform review");
 } else {
   if (!platformReviewerAssigned) {
-    bad_reasons.push("needs platform reviewer assigned")
+    bad_reasons.push("needs platform reviewer assigned");
+    if (bad_assignees.length == 0 && review.numUnresolvedDiscussions == 0) {
+      pendingReviewers[author_username] = {'username': author_username};
+    }
+  }
+}
+
+// Check for jenkins reviewer approval (when required).
+if (jenkinsRequiredFiles.length > 0) {
+  if (!jenkinsReviewerAssigned) {
+    bad_reasons.push("needs jenkins reviewer assigned");
+    if (bad_assignees.length == 0 && review.numUnresolvedDiscussions == 0) {
+      pendingReviewers[author_username] = {'username': author_username};
+    }
   }
 }
 
@@ -123,15 +160,20 @@ if (platformRequiredFiles.length == 0) {
 var singleReviewerOk = review.labels.indexOf('status: single reviewer ok') >= 0;
 if (!singleReviewerOk && (platformRequiredFiles.length > 0)) {
   if (assignees.length < 2) {
-    bad_reasons.push("needs at least two assigned reviewers")
+    bad_reasons.push("needs at least two assigned reviewers");
+    if (review.numUnresolvedDiscussions == 0) {
+      pendingReviewers[author_username] = {'username': author_username};
+    }
   }
 } else if (assignees.length < 1) {
-  bad_reasons.push("needs at least one assigned reviewer")
+  bad_reasons.push("needs at least one assigned reviewer");
+  pendingReviewers[author_username] = {'username': author_username};
 }
 
 // Check for DNM label.
 if (review.labels.indexOf('status: do not merge') >= 0) {
   bad_reasons.push('labeled "do not merge"');
+  pendingReviewers[author_username] = {'username': author_username};
 }
 
 // Check for commit curation.
@@ -140,6 +182,8 @@ var properlyCurated = review.labels.indexOf('status: commits are properly curate
 var squashingNow = review.labels.indexOf('status: squashing now') >= 0;
 if (multipleCommits && !(properlyCurated || squashingNow)) {
   bad_reasons.push('commits need curation (https://drake.mit.edu/reviewable.html#curated-commits)');
+  // TODO(jwnimmer-tri) This should blame the platform reviewer, not the author.
+  pendingReviewers[author_username] = {'username': author_username};
 }
 var mergeStyle = (multipleCommits && properlyCurated) ? 'merge' : 'squash';
 
@@ -151,6 +195,7 @@ if (mergeStyle == 'merge') {
     good_reasons.push('base commit is latest master');
   } else {
     bad_reasons.push('when planning a "properly curated" merge commit the PR must always be rebased onto latest master');
+    pendingReviewers[author_username] = {'username': author_username};
   }
 }
 
@@ -164,6 +209,8 @@ for (var i in review.labels) {
 }
 if (!has_release_notes_label) {
   bad_reasons.push('missing label for release notes');
+  // TODO(jwnimmer-tri) This should blame the platform reviewer, not the author.
+  pendingReviewers[author_username] = {'username': author_username};
 }
 
 // List bad reasons (only) if there are any, otherwise list the good ones (only).
@@ -185,9 +232,11 @@ return {
   disableGitHubApprovals: true,
   syncRequestedReviewers: false,
   files: completion_files,
+  pendingReviewers: pendingReviewers,
   debug: {approvals: approvals, baseSha: baseSha, headSha: headSha,
           defaultSquashCommitMessage: defaultSquashCommitMessage,
           platformExemptFiles: platformExemptFiles,
-          platformRequiredFiles: platformRequiredFiles}
+          platformRequiredFiles: platformRequiredFiles,
+          jenkinsRequiredFiles: jenkinsRequiredFiles}
 };
 ```
