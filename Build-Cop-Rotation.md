@@ -24,7 +24,7 @@
 * **2025-09-09**: `@tyler.yankee`and `@rpoyner-tri`
 * **2025-09-16**: `@betsymcphail`and `@liang.fok`
 * **2025-09-23**: `@Aiden McCormack`and `@ggould-tri`
-* **2025-09-03**: `@tyler.yankee`and `@rpoyner-tri`
+* **2025-09-30**: `@tyler.yankee`and `@rpoyner-tri`
 
 ### Build Cop Roster
 
