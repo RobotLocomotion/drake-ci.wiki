@@ -26,7 +26,7 @@ var platformReviewers = {'ericcousineau-tri' : true,
                          'sammy-tri' : true,
                          'seancurtis-tri' : true,
                          'sherm1' : true, 
-                         'xuchenhan-tri' : true,
+                         'xuchen-han' : true,
                          'russtedrake' : true,
                          };
 
