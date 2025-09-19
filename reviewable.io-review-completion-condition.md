@@ -78,9 +78,13 @@ for (var i in review.files) {
   } else {
     platformRequiredFiles.push(path);
   }
-  if (path.includes("bindings/pydrake")) {
+  if (path.startsWith("bindings/pydrake")) {
     if (!("group" in file)) {
       completion_files[i].group = "pydrake";
+    }
+  } else if (path.startsWith("bindings/generated_docstrings") && path.endsWith(".h")) {
+    if (!("group" in file)) {
+      completion_files[i].group = "generated_docstrings";
     }
   }
 }
