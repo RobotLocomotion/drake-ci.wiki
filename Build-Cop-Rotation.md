@@ -42,7 +42,7 @@ GitHub                                                     | Slack              
 * Build cop rotations usually begin on Tuesdays (at start of normal business hours Eastern Time) and run for one week.
 * Build cops should explicitly hand off to the new build cops at the end of each rotation in the #buildcop slack channel.
 * Build cops may be unavailable on or around [federal](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays#url=2021) or state ([CA](https://www.calhr.ca.gov/employees/pages/state-holidays.aspx), [MA](https://www.sec.state.ma.us/cis/cishol/holidx.htm), [NC](https://oshr.nc.gov/state-employee-resources/benefits/leave/holidays), [NY](https://www.cs.ny.gov/attendance_leave/2021_legal_holidays.cfm)) holidays.
-* Contact `@betsymcphail` or post on the #buildcop slack channel for  scheduling conflicts or queries.
+* Contact `@betsymcphail` or post on the #ci slack channel for  scheduling conflicts or queries.
 
 ### Archived Schedules
 
