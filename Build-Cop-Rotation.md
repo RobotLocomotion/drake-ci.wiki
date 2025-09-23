@@ -26,6 +26,20 @@
 * **2025-09-16**: `@betsymcphail`and `@sean.curtis`
 * **2025-09-23**: `@Aiden McCormack`and `@rpoyner-tri`
 * **2025-09-30**: `@tyler.yankee`and `@ggould-tri`
+* **2025-10-07**: `@betsymcphail` and `@sean.curtis`
+* **2025-10-14**: `@Aiden McCormack` and `@rpoyner-tri`
+* **2025-10-21**: `@betsymcphail` and `@ggould-tri`
+* **2025-10-28**: `@tyler.yankee`and `@sean.curtis`
+* **2025-11-04**: `@Aiden McCormack` and `@rpoyner-tri`
+* **2025-11-11**: `@tyler.yankee` and `@ggould-tri`
+* **2025-11-18**: `@betsymcphail`and `@sean.curtis`
+* **2025-11-25**: `@Aiden McCormack` and `@rpoyner-tri`
+* **2025-12-02**: `@tyler.yankee` and `@ggould-tri`
+* **2025-12-09**: `@Aiden McCormack` and  `@sean.curtis`
+* **2025-12-16**: `@betsymcphail`and `@rpoyner-tri`
+* **2025-12-23**: `@Aiden McCormack`and `@ggould-tri`
+* **2025-12-30**: `@tyler.yankee` and `@sean.curtis`
+
 
 ### Build Cop Roster
 
