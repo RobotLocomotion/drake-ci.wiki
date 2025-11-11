@@ -19,8 +19,8 @@
 * **2025-11-11**: `@tyler.yankee` and `@ggould-tri`
 * **2025-11-18**: `@betsymcphail`and `@sean.curtis`
 * **TRI Holiday 11-24 to 11-28**
-* **2025-12-01** (Monday start due to Holiday): `@tyler.yankee` and `@ggould-tri`
-* **2025-12-09**: `@Aiden McCormack` and  `@sean.curtis`
+* **2025-12-01** (Monday start due to Holiday): `@Aiden McCormack` and `@ggould-tri`
+* **2025-12-09**: `@tyler.yankee` and  `@sean.curtis`
 * **2025-12-16**: `@betsymcphail`and `@rpoyner-tri`
 * **TRI Holiday 12-23 to 12-31**
 
