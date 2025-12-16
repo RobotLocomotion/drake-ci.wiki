@@ -11,7 +11,6 @@
 
 * **2025-12-16**: `@betsymcphail`and `@rpoyner-tri`
 * **TRI Holiday 12-23 to 12-31**
-
 * **2026-01-05** (Monday start due to holiday): `@Aiden McCormack` and `@ggould-tri`
 * **2026-01-13**: `@betsymcphail` and `@rpoyner-tri`
 * **2026-01-20**: `@tyler.yankee` and `@sean.curtis`
