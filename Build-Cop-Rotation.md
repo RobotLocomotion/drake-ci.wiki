@@ -14,7 +14,7 @@
 * **2026-01-05** (Monday start due to holiday): `@Aiden McCormack` and `@ggould-tri`
 * **2026-01-13**: `@betsymcphail` and `@rpoyner-tri`
 * **2026-01-20**: `@tyler.yankee` and `@sean.curtis`
-* **2026-01-27**: `@Aiden McCormack` and `@ggould-tri`
+* **2026-01-27**: `@betsymcphail` and `@ggould-tri`
 * **2026-02-03**: `@betsymcphail` and `@rpoyner-tri`
 * **2026-02-10**: `@tyler.yankee` and `@sean.curtis`
 * **2026-02-17**: `@Aiden McCormack`and `@ggould-tri`
