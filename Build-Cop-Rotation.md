@@ -11,7 +11,6 @@
 
 * **2026-03-17**: `@betsymcphail` and `@ggould-tri`
 * **2026-03-24**: `@tyler.yankee` and `@rpoyner-tri`
-
 * **2026-03-31**: `@Tom Osika` and `@sean.curtis`
 * **2026-04-07**: `@tyler.yankee` and `@ggould-tri`
 * **2026-04-14**: `@betsymcphail` and `@rpoyner-tri`
