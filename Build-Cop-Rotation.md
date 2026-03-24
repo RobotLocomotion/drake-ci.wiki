@@ -9,20 +9,24 @@
 
 ### Current Schedule
 
-* **2025-12-16**: `@betsymcphail`and `@rpoyner-tri`
-* **TRI Holiday 12-23 to 12-31**
-* **2026-01-05** (Monday start due to holiday): `@Aiden McCormack` and `@ggould-tri`
-* **2026-01-13**: `@betsymcphail` and `@rpoyner-tri`
-* **2026-01-20**: `@tyler.yankee` and `@sean.curtis`
-* **2026-01-27**: `@betsymcphail` and `@ggould-tri`
-* **2026-02-03**: `@betsymcphail` and `@rpoyner-tri`
-* **2026-02-10**: `@tyler.yankee` and `@sean.curtis`
-* **2026-02-17**: `@Tom Osika` and `@ggould-tri`
-* **2026-02-24**: `@betsymcphail` and  `@sean.curtis`
-* **2026-03-03**: `@tyler.yankee`  and `@rpoyner-tri`
-* **2026-03-10**: `@Tom Osika` and  `@sean.curtis`
 * **2026-03-17**: `@betsymcphail` and `@ggould-tri`
 * **2026-03-24**: `@tyler.yankee` and `@rpoyner-tri`
+
+* **2026-03-31**: `@Tom Osika` and `@sean.curtis`
+* **2026-04-07**: `@tyler.yankee` and `@ggould-tri`
+* **2026-04-14**: `@betsymcphail` and `@rpoyner-tri`
+* **2026-04-21**: `@Tom Osika` and `@sean.curtis`
+* **2026-04-28**: `@betsymcphail` and `@ggould-tri`
+* **2026-05-05**: `@tyler.yankee` and `@rpoyner-tri`
+* **2026-05-12**: `@Tom Osika` and `@sean.curtis`
+* **2026-05-19**: `@betsymcphail`and `@ggould-tri`
+* **2026-05-26**: `@tyler.yankee` and  `@rpoyner-tri`
+* **2026-06-02**: `@Tom Osika`  and `@sean.curtis`
+* **2026-06-09**: `@betsymcphail` and  `@ggould-tri`
+* **2026-06-16**: `@tyler.yankee` and `@rpoyner-tri`
+* **2026-06-23**: `@Tom Osika` and `@sean.curtis`
+* **2026-06-30**: `@betsymcphail` and `@ggould-tri`
+
 
 
 ### Build Cop Roster
