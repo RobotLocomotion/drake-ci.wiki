@@ -71,6 +71,11 @@ for (var i in review.files) {
     if (!("group" in file)) {
       completion_files[i].group = "Dev Folders";
     }
+  } else if (path.includes("/experimental/")) {
+    platformExemptFiles.push(path);
+    if (!("group" in file)) {
+      completion_files[i].group = "Dev Folders";
+    }
   } else if (path.startsWith(".jenkins/")) {
     jenkinsRequiredFiles.push(path);
     platformExemptFiles.push(path);
@@ -84,7 +89,11 @@ for (var i in review.files) {
     }
   } else if (path.startsWith("bindings/generated_docstrings") && path.endsWith(".h")) {
     if (!("group" in file)) {
-      completion_files[i].group = "generated_docstrings";
+      completion_files[i].group = "pydrake generated_docstrings";
+    }
+  } else if (path.startsWith("tools/workspace/crate_universe/lock")) {
+    if (!("group" in file)) {
+      completion_files[i].group = "crate_universe lock";
     }
   }
 }
