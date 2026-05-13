@@ -79,7 +79,7 @@ for (var i in review.files) {
   } else if (path.startsWith(".jenkins/")) {
     jenkinsRequiredFiles.push(path);
     platformExemptFiles.push(path);
-      completion_files[i].group = "Jenkins";
+    completion_files[i].group = "Jenkins";
   } else {
     platformRequiredFiles.push(path);
   }
@@ -88,6 +88,7 @@ for (var i in review.files) {
       completion_files[i].group = "pydrake";
     }
   } else if (path.startsWith("bindings/generated_docstrings") && path.endsWith(".h")) {
+    platformExemptFiles.push(path);
     if (!("group" in file)) {
       completion_files[i].group = "pydrake generated_docstrings";
     }
