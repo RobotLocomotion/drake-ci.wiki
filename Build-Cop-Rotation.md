@@ -32,7 +32,6 @@
 
 GitHub                                                     | Slack               | Effective Working Timezone
 -----------------------------------------------------------|---------------------|---------------------------
-[@Aiden2244](https://github.com/Aiden2244)                 | `@Aiden McCormack`  | ET
 [@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`     | ET
 [@ggould-tri](https://github.com/ggould-tri)               | `@ggould-tri`       | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
