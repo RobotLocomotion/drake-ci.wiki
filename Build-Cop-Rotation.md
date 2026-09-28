@@ -9,28 +9,28 @@
 
 ### Current Schedule
 
-* **2026-06-23**: `@Tom Osika` and `@sean.curtis`
-* **2026-06-30**: `@betsymcphail` and `@ggould-tri`
-* **2026-07-07**: `@Tom Osika` and `@rpoyner-tri`
-* **2026-07-14**: `@betsymcphail` and `@sean.curtis`
-* **2026-07-21**: `@tyler.yankee` and `@ggould-tri`
-* **2026-07-28**: `@Tom Osika` and `@tyler.yankee`
-* **2026-08-04**: `@betsymcphail` and `@sean.curtis`
-* **2026-08-11**: `@rpoyner-tri` and `@ggould-tri`
-* **2026-08-18**: `@Tom Osika` and `@rpoyner-tri`
-* **2026-08-25**: `@betsymcphail` and `@sean.curtis`
-* **2026-09-01**: `@tyler.yankee` and `@ggould-tri`
-* **2026-09-08**: `@Tom Osika` and `@rpoyner-tri`
-* **2026-09-15**: `@betsymcphail` and `@ggould-tri`
 * **2026-09-22**: `@tyler.yankee` and `@sean.curtis`
 * **2026-09-29**: `@Tom Osika` and `@betsymcphail`
-
+* **2026-10-06**: `@Aiden Woodruff` and `@rpoyner-tri`
+* **2026-10-13**: `@betsymcphail` and `@sean.curtis`
+* **2026-10-20**: `@Tom Osika` and `@ggould-tri`
+* **2026-10-27**: `@Aiden Woodruff` and `@rpoyner-tri`
+* **2026-11-03**: `@betsymcphail` and `@sean.curtis`
+* **2026-11-10**: `@Tom Osika` and `@ggould-tri`
+* **2026-11-17**: `@Aiden Woodruff` and `@rpoyner-tri`
+* **2026-11-24**: (Holiday schedule TBD)
+* **2026-12-01**: `@betsymcphail` and `@sean.curtis`
+* **2026-12-08**: `@Tom Osika` and `@ggould-tri`
+* **2026-12-15**: `@Aiden Woodruff` and `@rpoyner-tri`
+* **2026-12-22**: (Holiday schedule TBD)
+* **2026-12-29**: (Holiday schedule TBD)
 
 
 ### Build Cop Roster
 
 GitHub                                                     | Slack               | Effective Working Timezone
 -----------------------------------------------------------|---------------------|---------------------------
+[@bobpaw](https://github.com/bobpaw)                       | `@Aiden Woodruff`   | ET
 [@BetsyMcPhail](https://github.com/BetsyMcPhail)           | `@betsymcphail`     | ET
 [@ggould-tri](https://github.com/ggould-tri)               | `@ggould-tri`       | ET
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
