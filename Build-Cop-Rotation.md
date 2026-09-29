@@ -12,8 +12,8 @@
 * **2026-09-22**: `@tyler.yankee` and `@sean.curtis`
 * **2026-09-29**: `@Tom Osika` and `@betsymcphail`
 * **2026-10-06**: `@Aiden Woodruff` and `@rpoyner-tri`
-* **2026-10-13**: `@betsymcphail` and `@sean.curtis`
-* **2026-10-20**: `@Tom Osika` and `@ggould-tri`
+* **2026-10-13**: `@betsymcphail` and `@ggould-tri`
+* **2026-10-20**: `@Tom Osika` and `@sean.curtis`
 * **2026-10-27**: `@Aiden Woodruff` and `@rpoyner-tri`
 * **2026-11-03**: `@betsymcphail` and `@sean.curtis`
 * **2026-11-10**: `@Tom Osika` and `@ggould-tri`
