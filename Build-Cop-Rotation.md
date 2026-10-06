@@ -21,7 +21,7 @@
 * **2026-11-25**: Holiday
 * **2026-11-30** (Monday start due to Holiday): `@betsymcphail` and `@sean.curtis`
 * **2026-12-08**: `@Tom Osika` and `@ggould-tri`
-* **2026-12-15 to 2026-12-22** (Tuesday end due to Holiday)**: `@Aiden Woodruff` and `@rpoyner-tri`
+* **2026-12-15 to 2026-12-22** (Tuesday end due to Holiday): `@Aiden Woodruff` and `@rpoyner-tri`
 * **2026-12-23**: Holiday
 * **2026-12-29**: Holiday
 
