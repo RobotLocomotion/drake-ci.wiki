@@ -18,6 +18,7 @@
 * **2026-11-03**: `@betsymcphail` and `@sean.curtis`
 * **2026-11-10**: `@Tom Osika` and `@ggould-tri`
 * **2026-11-17 to 2026-11-24** (Tuesday end due to Holiday): `@Aiden Woodruff` and `@rpoyner-tri`
+* **2026-11-23 and 2026-11-24** `@betsymcphail` and `@rpoyner-tri`
 * **2026-11-25**: Holiday
 * **2026-11-30** (Monday start due to Holiday): `@betsymcphail` and `@sean.curtis`
 * **2026-12-08**: `@Tom Osika` and `@ggould-tri`
