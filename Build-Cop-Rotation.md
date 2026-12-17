@@ -37,7 +37,6 @@ GitHub                                                     | Slack              
 [@rpoyner-tri](https://github.com/rpoyner-tri)             | `@rpoyner-tri`      | PT
 [@SeanCurtis-TRI](https://github.com/SeanCurtis-TRI)       | `@sean.curtis`      | ET
 [@tom-osika](https://github.com/tom-osika)                 | `@Tom Osika`        | ET
-[@tyler-yankee](https://github.com/tyler-yankee)           | `@tyler.yankee`     | ET
 
 ### Notes
 
