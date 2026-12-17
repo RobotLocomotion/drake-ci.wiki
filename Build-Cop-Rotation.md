@@ -9,23 +9,22 @@
 
 ### Current Schedule
 
-* **2026-09-22**: `@tyler.yankee` and `@sean.curtis`
-* **2026-09-29**: `@Tom Osika` and `@betsymcphail`
-* **2026-10-06**: `@Aiden Woodruff` and `@rpoyner-tri`
-* **2026-10-13**: `@betsymcphail` and `@ggould-tri`
-* **2026-10-20**: `@Tom Osika` and `@sean.curtis`
-* **2026-10-27**: `@Aiden Woodruff` and `@rpoyner-tri`
-* **2026-11-03**: `@betsymcphail` and `@sean.curtis`
-* **2026-11-10**: `@Tom Osika` and `@ggould-tri`
-* **2026-11-17 to 2026-11-24** (Tuesday end due to Holiday): `@Aiden Woodruff` and `@rpoyner-tri`
-* **2026-11-23 and 2026-11-24** `@betsymcphail` and `@rpoyner-tri`
-* **2026-11-25**: Holiday
-* **2026-11-30** (Monday start due to Holiday): `@betsymcphail` and `@sean.curtis`
-* **2026-12-08**: `@Tom Osika` and `@ggould-tri`
 * **2026-12-15 to 2026-12-22** (Tuesday end due to Holiday): `@Aiden Woodruff` and `@rpoyner-tri`
 * **2026-12-23**: Holiday
 * **2026-12-29**: Holiday
-
+* **2027-01-05**: `@Tom Osika` and `@ggould-tri`
+* **2027-01-12**: `@Aiden Woodruff` and `@rpoyner-tri`
+* **2027-01-19**: `@betsymcphail` and `@sean.curtis`
+* **2027-01-26**: `@Tom Osika` and `@rpoyner-tri`
+* **2027-02-02**: `@Aiden Woodruff` and `@sean.curtis`
+* **2027-02-09**: `@betsymcphail` and `@ggould-tri`
+* **2027-02-16**: `@Tom Osika` and `@sean.curtis`
+* **2027-02-23**: `@Aiden Woodruff` and `@ggould-tri`
+* **2027-03-02**: `@betsymcphail` and `@rpoyner-tri`
+* **2027-03-09**: `@Tom Osika` and `@ggould-tri`
+* **2027-03-16**: `@betsymcphail` and `@rpoyner-tri`
+* **2027-03-23**: `@Aiden Woodruff` and `@sean.curtis`
+* **2027-03-30**: `@Tom Osika` and `@rpoyner-tri`
 
 ### Build Cop Roster
 
