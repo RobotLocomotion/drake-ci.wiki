@@ -49,8 +49,9 @@ GitHub                                                     | Slack              
 
 ### Archived Schedules
 
+* [[Build Cop Rotation Q4 2026]]
 * [[Build Cop Rotation Q3 2026]]
 * [[Build Cop Rotation Q2 2026]]
 * [[Build Cop Rotation Q1 2026]]
-* [[Build Cop Rotation Q4 2025]]
+
 
